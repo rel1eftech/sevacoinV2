@@ -1,0 +1,43 @@
+# SevaCoin — robots.txt (SEO-LAUNCH.md item 2)
+# Content pages are open to search engines and AI answer engines. Only utility paths are kept out.
+
+User-agent: *
+Allow: /
+Disallow: /404.html
+Disallow: /coin/
+Disallow: /docs/
+Disallow: /scripts/
+
+# Search engines
+User-agent: Googlebot
+Allow: /
+User-agent: Bingbot
+Allow: /
+User-agent: Applebot
+Allow: /
+
+# AI answer engines and training crawlers (allowed on purpose: see SEO-LAUNCH.md item 2)
+User-agent: GPTBot
+Allow: /
+User-agent: ChatGPT-User
+Allow: /
+User-agent: OAI-SearchBot
+Allow: /
+User-agent: ClaudeBot
+Allow: /
+User-agent: anthropic-ai
+Allow: /
+User-agent: PerplexityBot
+Allow: /
+User-agent: Google-Extended
+Allow: /
+User-agent: Applebot-Extended
+Allow: /
+User-agent: CCBot
+Allow: /
+User-agent: Amazonbot
+Allow: /
+User-agent: Bytespider
+Allow: /
+
+Sitemap: https://sevacoin.com/sitemap.xml

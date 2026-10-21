@@ -1,0 +1,36 @@
+# SevaCoin
+
+> SevaCoin (SEVA Coin) is a healthcare blockchain token for secure patient data exchange, wellness rewards and community governance. It is backed by a pain management network in Tulsa, Dallas and New Mexico, building healthcare equity.
+
+SevaCoin is a single-page website. Everything below lives on https://sevacoin.com/ under the section anchors given. The full page text is at https://sevacoin.com/llms-full.txt.
+
+## Key pages
+
+- [Home](https://sevacoin.com/): Building Healthcare Equity. What SevaCoin is, how it works and how to get started.
+- [What is SevaCoin?](https://sevacoin.com/#about): A blockchain token tailored for healthcare innovation: secure patient data exchange, wellness program incentives and community governance.
+- [Why SevaCoin](https://sevacoin.com/#why): Secure (cryptographic protection 24/7), fast (confirmations under 3 seconds), eco-friendly (Proof-of-Stake, 99% less energy than mining) and globally accessible.
+- [Getting started](https://sevacoin.com/#get-started): Three steps: choose a wallet, configure it, get some SevaCoin.
+- [Coin supply](https://sevacoin.com/#supply): Total supply, distribution, release schedule and contract address are to be announced before launch.
+- [Verified Human](https://sevacoin.com/#verified): Coming soon. Each holder will be verified as a real, unique person through World ID without sharing their name or health information.
+- [SEVA Avatar](https://sevacoin.com/#avatar): Coming soon. An avatar linked to each holder's SEVA Coin.
+- [Find out more](https://sevacoin.com/#resources): The Seva Foundation, developer blogs, official announcements and FAQs.
+- [Apparel](https://sevacoin.com/#apparel): SevaWear scrubs, jackets and t-shirts, sold at https://www.sevawear.com/.
+
+## Frequently asked questions
+
+- What is SevaCoin? A blockchain-based token tailored for healthcare innovation that supports secure patient data exchange, incentivizes wellness programs and fosters community governance.
+- Do I need crypto experience? No. Choose a wallet, configure it with the guide, and get some SevaCoin.
+- How fast are transactions? They confirm in under three seconds, anywhere in the world.
+- Is SevaCoin eco-friendly? Yes. It uses Proof-of-Stake, which uses 99% less energy than traditional mining.
+
+## Organisation
+
+- Parent network: https://www.sevahealthcare.com/ (pain management network in Tulsa, Dallas and New Mexico)
+- Apparel: https://www.sevawear.com/
+- Support: 24/7 through sevahealthcare.com
+- Contact: [[TODO: public email and phone]]
+
+## Policies
+
+- [Privacy Policy](https://sevacoin.com/privacy.html): How the website handles personal data.
+- [Cookie Policy](https://sevacoin.com/cookies.html): The cookies the website sets.

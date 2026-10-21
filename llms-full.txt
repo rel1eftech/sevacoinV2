@@ -1,0 +1,434 @@
+# SevaCoin
+
+> SevaCoin is a healthcare blockchain token for secure patient data exchange, wellness rewards and community governance. See how it works and get started.
+
+Source: https://sevacoin.com/  (generated from index.html by scripts/build-llms.js on 2026-10-21)
+
+SevaCoin (also written SEVA Coin) is backed by a pain management network in Tulsa, Dallas and New Mexico (https://www.sevahealthcare.com/), building healthcare equity. SevaWear medical apparel: https://www.sevawear.com/
+
+---
+
+# Home: Healthcare Blockchain Token for Health Equity | SevaCoin
+
+SevaCoin
+
+## Building Healthcare Equity
+
+Secure, transparent, and community-driven — empowering healthier lives through blockchain.
+
+- < 3s Confirmations
+- 99% Less energy
+- 24/7 Support
+
+---
+
+# What is SevaCoin?
+
+What is SevaCoin?
+
+### Secure, transparent, and community-driven — empowering healthier lives through blockchain.
+
+SevaCoin is a blockchain-based token tailored for healthcare innovation. It supports secure patient data exchange, incentivizes wellness programs, and fosters community governance in the health ecosystem.
+
+#### Secure patient data exchange
+
+Patient data moves securely, protected by advanced cryptographic security 24/7.
+
+#### Wellness program incentives
+
+Wellness programs reward healthy habits in SevaCoin, sent anywhere in under 3 seconds.
+
+#### Community governance
+
+A transparent, community-driven health ecosystem, steered by the people it serves.
+
+---
+
+# Why SevaCoin
+
+### Why SevaCoin: secure, fast, eco-friendly and globally accessible.
+
+#### Secure
+
+Advanced cryptographic security ensures your transactions and wallet are protected 24/7.
+
+#### Fast
+
+Lightning-fast transactions with confirmation times under 3 seconds worldwide.
+
+#### Eco-Friendly
+
+Proof-of-Stake consensus mechanism uses 99% less energy than traditional mining.
+
+#### Global Accessibility
+
+Send and receive payments anywhere in the world, instantly.
+
+---
+
+# Getting started: three steps to your first SevaCoin
+
+Getting started
+
+### Three steps to your first SevaCoin
+
+Follow these simple steps to begin your journey with SevaCoin.
+
+- Step 1: Choose your wallet A wallet is necessary for people wanting to use, trade or hold SevaCoin. You can pick a wallet. Learn more
+- Step 2: Configure your wallet After downloading, you can configure your wallet according to our guide. Guide
+- Step 3: Get some SevaCoin There are lots of ways to get your hands on some SevaCoin. Learn more
+
+---
+
+# Coin supply
+
+Coin supply
+
+### How SEVA Coin is issued
+
+The total supply, how it is distributed and when it is released will be published here before launch, so every holder can see exactly how SEVA Coin is issued.
+
+- Total supply: To be announced
+- Distribution: To be announced
+- Release schedule: To be announced
+- Contract address: Published at launch
+
+---
+
+# Mission
+
+Our mission
+
+### Do Only Good Everyday.
+
+SevaCoin is a blockchain-based token tailored for healthcare innovation. It supports secure patient data exchange, incentivizes wellness programs, and fosters community governance in the health ecosystem.
+
+- Twitter
+- Reddit
+- Discord
+
+---
+
+# Verified Human (coming soon)
+
+Verified Human Coming soon
+
+### One real person behind every SEVA Coin.
+
+Every SEVA Coin holder will be verified as a real, unique person. That keeps community rewards and votes fair: they reach people, not bots or duplicate accounts.
+
+We are integrating World ID (Worldcoin) to do this privately. You prove you are a unique human without handing over your name or any health information.
+
+- Real people only Each verification belongs to one unique human.
+- Private by design SEVA learns that you are verified, not who you are.
+- One account per person Duplicate and automated accounts are kept out.
+Verified human
+
+Proof of personhood via World ID
+
+- Status: Not started
+- Unique person: —
+- Data shared with SEVA: None
+
+---
+
+# SEVA Avatar (coming soon)
+
+Your name
+
+@seva-holder
+
+Your SEVA Avatar Coming soon
+
+### An avatar linked to your SEVA Coin.
+
+Each holder will get a SEVA Avatar that is linked to their SEVA Coin. It is how you will appear across the SEVA community, with your Verified Human status showing there is a real person behind it.
+
+- Linked to your coin Your avatar and your SEVA Coin wallet belong together.
+- Backed by Verified Human One person, one avatar.
+- Yours to shape Customisation arrives with the launch.
+
+---
+
+# Find out more
+
+Explore
+
+### Find out more about SevaCoin .
+
+The Seva Foundation, posts from the developers, announcements from the team and answers to the questions we hear most.
+
+- 01 Foundation Learn more about the Seva Foundation and its mission for health & trust Mission Health Trust
+- 02 Blogs Stay up to date with blog posts from SevaCoin developers Developers Updates Posts
+- 03 Announcements Announcements from the SevaCoin team can be found here Team News Updates
+- 04 FAQs Read our responses to frequently asked questions about SevaCoin Questions Answers Support
+
+---
+
+# Apparel
+
+SevaWear
+
+### Apparel
+
+Wear SEVA — scrubs, jackets and t-shirts with the SEVA logo
+
+- Scrubs For long shifts on the ward View scrubs on SevaWear (opens in a new tab)
+- Jacket A clean layer over scrubs View jackets on SevaWear (opens in a new tab)
+- T-shirt Everyday tee with the SEVA logo View t-shirts on SevaWear (opens in a new tab)
+
+---
+
+# The Seva Foundation
+
+01 · Foundation
+
+### The Seva Foundation
+
+The mission behind SevaCoin: health and trust, built into the way care is paid for, shared and governed.
+
+#### Our mission
+
+Seva means selfless service. The Seva Foundation exists to put that idea at the centre of healthcare: care that is fair to reach, records that patients can trust, and a community that has a real say in how the system grows. SevaCoin is the tool the Foundation uses to get there.
+
+#### Building healthcare equity
+
+Too much of healthcare still depends on where you live and which paperwork reaches which desk. A shared, transparent ledger lets patients, providers and programmes work from the same trusted record, wherever they are.
+
+#### What the Foundation stands on
+
+- Secure patient data exchange Records move between the people who need them, protected by advanced cryptography.
+- Wellness incentives Healthy habits and wellness programmes can be rewarded in SevaCoin.
+- Community governance Holders help steer the health ecosystem, rather than a single gatekeeper.
+
+#### Trust by design
+
+SevaCoin runs on a Proof-of-Stake network that uses 99% less energy than traditional mining, and confirms transactions in under three seconds worldwide. Every transfer is recorded on the ledger, so anyone can verify how funds move.
+
+---
+
+# Blogs
+
+02 · Blogs
+
+### From the SevaCoin developers
+
+Stay up to date with blog posts from the people building SevaCoin: how it works, what is next, and why.
+
+#### What we write about
+
+- Engineering How the Proof-of-Stake network keeps confirmations under three seconds while using a fraction of the energy.
+- Security How patient data stays protected end to end, and how to keep your own wallet safe.
+- Wellness programmes How incentives are designed so they reward real, healthy habits.
+- Governance How community proposals work and how holders take part.
+
+#### Start here
+
+New to SevaCoin? The three-step guide on this page walks you through choosing a wallet, configuring it and getting your first SevaCoin.
+
+First posts are on the way. New posts will appear here as soon as they go live.
+
+---
+
+# Announcements
+
+03 · Announcements
+
+### News from the SevaCoin team
+
+Official announcements from the SevaCoin team can be found here, and only here.
+
+#### What gets announced
+
+- Network updates Upgrades and changes to the SevaCoin network.
+- Wallets and access New ways to buy, hold and use SevaCoin.
+- Programmes and partners New wellness programmes and the healthcare partners joining them.
+- Governance Community votes and their results.
+Stay safe. The SevaCoin team will never ask for your recovery phrase or private keys, and will never ask you to send coins to "verify" a wallet. If a message does, it is not from us.
+
+Announcements will be posted here as they are made.
+
+---
+
+# Frequently asked questions
+
+04 · FAQs
+
+### Frequently asked questions
+
+Our responses to the questions we hear most about SevaCoin.
+
+**Q: What is SevaCoin?**
+SevaCoin is a blockchain-based token tailored for healthcare innovation. It supports secure patient data exchange, incentivizes wellness programs, and fosters community governance in the health ecosystem.
+
+**Q: Do I need crypto experience to start?**
+No. Choose a wallet, configure it with our guide, and get some SevaCoin. The three steps are explained in the Getting started section of this page.
+
+**Q: How do I get SevaCoin?**
+There are lots of ways to get your hands on some SevaCoin. Once your wallet is set up you can receive it from another holder, and wellness programmes can reward you with it.
+
+**Q: Is my wallet secure?**
+Advanced cryptographic security protects your transactions and wallet 24/7. Your recovery phrase is the key to your wallet: keep it offline, never share it, and never type it into a website or message.
+
+**Q: How fast are transactions?**
+Transactions confirm in under three seconds, anywhere in the world.
+
+**Q: Is SevaCoin eco-friendly?**
+Yes. SevaCoin uses a Proof-of-Stake consensus mechanism, which uses 99% less energy than traditional mining.
+
+**Q: Can I use it in my country?**
+SevaCoin is built for global accessibility: you can send and receive payments anywhere in the world, instantly.
+
+**Q: How is patient data protected?**
+Data exchange is secured with cryptography so records reach only the people who are meant to see them.
+
+**Q: I still have a question.**
+Our support team is here for you 24/7 through sevahealthcare.com .
+
+---
+
+# Step 1: Choose your wallet
+
+Step 01 · Getting started
+
+### Choose your wallet
+
+A wallet is necessary for people wanting to use, trade or hold SevaCoin. Here is how to pick the right one.
+
+#### What a wallet does
+
+A wallet holds the keys that prove your SevaCoin belongs to you. It lets you see your balance, receive coins and send them anywhere in the world in under three seconds.
+
+#### The three kinds of wallet
+
+- Mobile An app on your phone. Easiest for everyday payments and receiving rewards on the go.
+- Desktop Software on your computer. Good for managing larger balances from home.
+- Hardware A small physical device that keeps your keys offline. The safest choice for long-term holding.
+
+#### What to check before you choose
+
+- It supports the SevaCoin network.
+- You download it only from the official source or app store listing.
+- It gives you a recovery phrase that only you control.
+- It lets you protect it with a PIN, password or fingerprint.
+Not sure which to pick? Start with a mobile wallet. You can move your SevaCoin to a hardware wallet later as your balance grows.
+
+---
+
+# Step 2: Configure your wallet
+
+Step 02 · Guide
+
+### Configure your wallet
+
+After downloading, configure your wallet with this guide. It takes a few minutes.
+
+#### Set it up step by step
+
+- Install and open it Choose "Create a new wallet".
+- Write down your recovery phrase Copy the words on paper, in order, and keep them somewhere safe and offline. Never photograph them or store them online.
+- Confirm the phrase The wallet asks you to re-enter some words to make sure you saved them correctly.
+- Lock it Set a strong PIN or password, and turn on fingerprint or face unlock if your device has it.
+- Find your receive address Tap "Receive" to see the address other people use to send you SevaCoin.
+- Test with a small amount Before moving a larger balance, send or receive a small amount to check that everything works.
+Your recovery phrase is your wallet. Anyone who has it can take your SevaCoin. The SevaCoin team will never ask you for it, and you should never type it into a website or message.
+
+---
+
+# Step 3: Get some SevaCoin
+
+Step 03 · Getting started
+
+### Get some SevaCoin
+
+There are lots of ways to get your hands on some SevaCoin. These are the main ones.
+
+#### Ways to get SevaCoin
+
+- Earn it through wellness SevaCoin incentivizes wellness programs. Taking part in a programme can reward you in SevaCoin.
+- Receive it from someone Share your receive address with another holder and they can send you SevaCoin from anywhere in the world, instantly.
+- Buy it Where SevaCoin is offered for sale, you can buy it and send it to your wallet. New places to buy are published in our announcements.
+- Join the community Take part in community governance and conversations, and stay up to date with what is coming next.
+
+#### Stay safe
+
+- Use only official SevaCoin links and our announcements.
+- Ignore offers to "double" your coins. They are always scams.
+- Check the address before every transfer. Transactions cannot be reversed.
+Need a hand? Our support team is here for you 24/7. Use "Ask us a question" below.
+
+---
+
+# Secure patient data exchange
+
+01 · What is SevaCoin?
+
+### Secure patient data exchange
+
+SevaCoin supports the secure exchange of patient data, so the right records reach the right people, and no one else.
+
+#### Why it matters
+
+Patient records are often spread across clinics, labs and pharmacies that cannot easily share them. Every time a record has to be re-requested, posted or re-typed, care slows down and mistakes creep in.
+
+#### How SevaCoin helps
+
+- Protected end to end Advanced cryptographic security protects every exchange, 24/7.
+- A trusted record A shared, transparent ledger means everyone works from the same verifiable history.
+- Fast, anywhere Confirmations take under three seconds, wherever the patient and provider are.
+- Built for the community How the system grows is steered by the community, not a single gatekeeper.
+In short: secure, transparent and community-driven data exchange, so care can move as fast as the people who need it.
+
+---
+
+# Wellness program incentives
+
+02 · What is SevaCoin?
+
+### Wellness program incentives
+
+SevaCoin incentivizes wellness programs, rewarding the healthy habits that keep people well.
+
+#### Rewarding prevention, not just treatment
+
+Most healthcare money is spent after someone gets sick. Wellness programmes work the other way round: they encourage the everyday choices that keep people healthy. SevaCoin gives those programmes a simple, global way to say thank you.
+
+#### How it works
+
+- Join a programme Take part in a wellness programme that rewards in SevaCoin.
+- Build healthy habits Reach the goals the programme sets.
+- Get rewarded SevaCoin arrives in your wallet, confirmed in under three seconds.
+
+#### Good for people and the planet
+
+SevaCoin runs on Proof-of-Stake, which uses 99% less energy than traditional mining, so rewarding wellness does not cost the earth.
+
+---
+
+# Community governance
+
+03 · What is SevaCoin?
+
+### Community governance
+
+SevaCoin fosters community governance in the health ecosystem. The people it serves help decide where it goes.
+
+#### A say for everyone
+
+Seva means selfless service. Community governance puts that idea into practice: instead of one company deciding everything, the community proposes, discusses and votes on how the health ecosystem grows.
+
+#### How the community takes part
+
+- Propose Suggest new programmes, partners and improvements.
+- Discuss Join the conversations in our worldwide community.
+- Vote Help decide which proposals move forward.
+- See the results Votes and their outcomes are shared in our announcements, for everyone to check.
+Transparent by design. Every transaction is recorded on the ledger, so the community can verify how funds move.
+
+---
+
+# Policies
+
+- Privacy Policy: https://sevacoin.com/privacy.html
+- Cookie Policy: https://sevacoin.com/cookies.html
+
