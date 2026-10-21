@@ -520,8 +520,6 @@ p { margin: 0; }
   .step-art img { animation: none; }
 }
 
-}
-
 .link-arrow {
   font-weight: 700; color: var(--teal-deep); text-decoration: none; display: inline-flex; gap: 6px;
 }
@@ -596,8 +594,6 @@ p { margin: 0; }
 }
 @media (prefers-reduced-motion: reduce) {
   .explore-row, .explore-ico, .explore-go, .explore-tags { transition: none; }
-}
-
 }
 
 
