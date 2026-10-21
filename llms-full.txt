@@ -103,10 +103,6 @@ Our mission
 
 SevaCoin is a blockchain-based token tailored for healthcare innovation. It supports secure patient data exchange, incentivizes wellness programs, and fosters community governance in the health ecosystem.
 
-- Twitter
-- Reddit
-- Discord
-
 ---
 
 # Verified Human (coming soon)

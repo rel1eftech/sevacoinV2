@@ -457,70 +457,52 @@ p { margin: 0; }
   .why-tilt { transform: none; }
 }
 
-/* Steps ("Getting started"): the earth scene as the stage, text on its glass cards, light strings behind them */
-.section.section-steps { position: relative; overflow: hidden; isolation: isolate; color: var(--on-dark); padding: 0; background: #030918; }
-.steps-frame { position: relative; width: 100%; margin: 0 auto; --su: 1vw; }
-.steps-scene { display: block; width: 100%; height: 48vw; min-height: 170px; object-fit: cover; object-position: 50% 0; mask-image: linear-gradient(180deg, #000 55%, transparent); -webkit-mask-image: linear-gradient(180deg, #000 55%, transparent); }
-/* the light strings: drawn once, then they breathe; lit nodes ride along them */
-.steps-strings { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; display: none; }
-.steps-strings path { fill: none; stroke-linecap: round; vector-effect: non-scaling-stroke; stroke-dasharray: 1; stroke-dashoffset: 1; }
-.steps-strings .str { stroke: #8fe3ff; stroke-width: 1.6; opacity: .85; animation: str-draw 2.4s cubic-bezier(.4, 0, .2, 1) forwards, str-breathe 5s ease-in-out 2.4s infinite; animation-delay: 0s, calc(2.4s + var(--d, 0s)); }
-.steps-strings .str-glow { stroke: #3f9fff; stroke-width: 7; opacity: .35; filter: url(#str-blur); animation: str-draw 2.4s cubic-bezier(.4, 0, .2, 1) forwards, str-breathe 5s ease-in-out 2.4s infinite; animation-delay: 0s, calc(2.4s + var(--d, 0s)); }
-.steps-strings path { pathLength: 1; }
-@keyframes str-draw { to { stroke-dashoffset: 0; } }
-@keyframes str-breathe { 0%, 100% { opacity: .55; } 50% { opacity: 1; } }
-.steps-strings .str-nodes circle { fill: #eaf8ff; filter: drop-shadow(0 0 6px #9fe6ff) drop-shadow(0 0 14px rgba(80, 180, 255, .8)); }
+/* Steps ("Getting started"): three glass cards over the globe. The globe is one background layer, so it can be
+   swapped by changing the url below (and --globe-x/--globe-y to place the sphere). */
+.section.section-steps { position: relative; overflow: hidden; isolation: isolate; color: var(--on-dark); padding: 88px 0 56px; background-color: #030918;
+  background-image: linear-gradient(180deg, #030918 0%, rgba(3, 9, 24, .55) 34%, rgba(3, 9, 24, .2) 60%, rgba(3, 9, 24, .85) 100%), url("../img/globe.webp?v=20261021c");
+  background-repeat: no-repeat; background-size: 100% 100%, 260vw auto; background-position: 0 0, -124vw 330px; }
+.steps-frame { position: relative; width: min(1180px, 100% - 32px); margin: 0 auto; }
 /* heading */
-.steps-head { max-width: 760px; margin: 0 auto; padding: 0 16px; text-align: center; }
+.steps-head { max-width: 760px; margin: 0 auto; padding: 0; text-align: center; }
 .steps-eyebrow { display: flex; align-items: center; justify-content: center; gap: 16px; color: #8fe0f0; letter-spacing: .22em; margin-bottom: 18px; }
 .steps-eyebrow i { width: 56px; height: 2px; background: linear-gradient(90deg, rgba(143, 230, 255, 0), #8fe6ff); box-shadow: 0 0 10px rgba(143, 230, 255, .6); }
 .steps-eyebrow i:last-child { background: linear-gradient(90deg, #8fe6ff, rgba(143, 230, 255, 0)); }
 .steps-head h2 { font-size: clamp(2.1rem, 3.6vw, 3.2rem); line-height: 1.08; margin: 0 0 12px; color: #fff; }
 .steps-head h2 em { font-style: normal; color: #9fe8ff; }
 .steps-intro { color: #c3d3e6; font-size: 1.05rem; line-height: 1.5; margin: 0; }
-/* cards: on phones plain glass cards; on desktop the text sits on the cards in the picture */
-.steps { list-style: none; margin: 0; padding: 24px 16px 0; display: grid; gap: 40px; }
-.step { position: relative; padding: 40px 24px 24px; border-radius: 22px; background: linear-gradient(180deg, rgba(16, 36, 70, .8), rgba(8, 20, 46, .9)); border: 1px solid rgba(130, 205, 255, .42); display: flex; flex-direction: column; }
-.step-num { position: absolute; top: 0; left: 50%; translate: -50% -50%; width: 50px; height: 50px; border-radius: 50%; display: grid; place-items: center; font: 700 1rem/1 var(--font-body); color: #fff; background: radial-gradient(circle at 50% 35%, #1b3a6a, #0b1b3a 70%); border: 2px solid rgba(150, 225, 255, .85); box-shadow: 0 0 22px rgba(80, 180, 255, .55); }
-.step-art { position: relative; height: 150px; margin: 0 0 12px; }
+/* cards: identical structure, so the titles, text and buttons line up across all three */
+.steps { list-style: none; margin: 56px 0 0; padding: 0; display: grid; gap: 44px; }
+.step { position: relative; padding: 44px 26px 26px; border-radius: 22px; display: flex; flex-direction: column;
+  background: linear-gradient(180deg, rgba(16, 40, 80, .62), rgba(6, 18, 44, .78)); border: 1px solid rgba(130, 205, 255, .5);
+  box-shadow: 0 0 0 1px rgba(130, 205, 255, .08) inset, 0 0 34px -10px rgba(80, 180, 255, .55), 0 30px 60px -30px rgba(0, 0, 0, .7);
+  backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); }
+.step-num { position: absolute; top: 0; left: 50%; translate: -50% -50%; width: 50px; height: 50px; border-radius: 50%; display: grid; place-items: center; font: 700 1rem/1 var(--font-body); color: #fff;
+  background: radial-gradient(circle at 50% 35%, #1b3a6a, #0b1b3a 70%); border: 2px solid rgba(143, 230, 255, .7); box-shadow: 0 0 18px rgba(80, 180, 255, .55); }
+.step-art { position: relative; height: 150px; margin: 0 0 14px; }
 .step-art img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; animation: step-hover 6s ease-in-out infinite; }
 .step-2 .step-art img { animation-delay: -2s; } .step-3 .step-art img { animation-delay: -4s; }
 @keyframes step-hover { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
-.step h3 { font-family: var(--font-display); font-weight: 600; font-size: 1.4rem; letter-spacing: -.01em; margin: 0 0 8px; color: #fff; }
-.step p { color: #c3d3e6; line-height: 1.5; margin: 0 0 16px; flex: 1; font-size: .98rem; }
-.step-link { align-self: flex-start; display: inline-flex; align-items: center; gap: 12px; padding: 10px 20px; border-radius: 999px; border: 1px solid rgba(143, 230, 255, .7); color: #9fe8ff; font-weight: 600; text-decoration: none; transition: background .2s ease, color .2s ease, box-shadow .2s ease; }
+.step h3 { font-family: var(--font-display); font-weight: 600; font-size: 1.4rem; line-height: 1.2; letter-spacing: -.01em; margin: 0 0 8px; color: #fff; }
+.step p { color: #c3d3e6; line-height: 1.5; margin: 0 0 18px; flex: 1; font-size: .98rem; }
+.step-link { align-self: flex-start; display: inline-flex; align-items: center; gap: 12px; padding: 10px 20px; border-radius: 999px; border: 1px solid rgba(143, 230, 255, .7); color: #9fe8ff; font-weight: 600; text-decoration: none; transition: background .2s ease, box-shadow .2s ease; }
 .step-link:hover, .step-link:focus-visible { background: rgba(95, 200, 255, .18); box-shadow: 0 0 20px rgba(80, 180, 255, .45); outline: none; }
-.steps-cta { display: flex; justify-content: center; padding: 36px 16px 56px; }
+.steps-cta { display: flex; justify-content: center; padding: 40px 0 0; }
 .steps-cta .btn-glow { background: linear-gradient(100deg, #bfe6ef 0%, #6fc0dc 45%, #6197c9 100%); color: #06132a; box-shadow: 0 0 30px rgba(95, 200, 255, .45); }
 
-/* Desktop: the design fills a 16:9 frame that fits the screen; everything is placed on it (% of 1672 x 941) */
+/* Desktop: the three cards in a row, the sphere centred under them */
 @media (min-width: 921px) {
-  .section.section-steps { display: grid; place-items: center; }
-  /* the frame always spans the full width (the design is 16:9); on wider-than-16:9 screens the section is simply
-     a little taller than the viewport */
-  .steps-frame { width: 100%; --su: 1vw; aspect-ratio: 1672 / 941; }
-  .steps-scene { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: fill; }
-  .steps-strings { display: block; mask-image: url("data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%201672%20941%22%20preserveAspectRatio%3D%22none%22%3E%3Cmask%20id%3D%22m%22%3E%3Crect%20width%3D%221672%22%20height%3D%22941%22%20fill%3D%22%23fff%22%2F%3E%3Cg%20fill%3D%22%23000%22%3E%3Crect%20x%3D%22246%22%20y%3D%22408%22%20width%3D%22372%22%20height%3D%22398%22%20rx%3D%2222%22%2F%3E%3Crect%20x%3D%22656%22%20y%3D%22408%22%20width%3D%22362%22%20height%3D%22398%22%20rx%3D%2222%22%2F%3E%3Crect%20x%3D%221058%22%20y%3D%22408%22%20width%3D%22370%22%20height%3D%22398%22%20rx%3D%2222%22%2F%3E%3C%2Fg%3E%3C%2Fmask%3E%3Crect%20width%3D%221672%22%20height%3D%22941%22%20fill%3D%22%23fff%22%20mask%3D%22url(%23m)%22%2F%3E%3C%2Fsvg%3E"), linear-gradient(90deg, #fff calc(50% - min(88.84svh, 50vw)), transparent calc(50% - min(88.84svh, 50vw)), transparent calc(50% + min(88.84svh, 50vw)), #fff calc(50% + min(88.84svh, 50vw))); -webkit-mask-image: url("data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%201672%20941%22%20preserveAspectRatio%3D%22none%22%3E%3Cmask%20id%3D%22m%22%3E%3Crect%20width%3D%221672%22%20height%3D%22941%22%20fill%3D%22%23fff%22%2F%3E%3Cg%20fill%3D%22%23000%22%3E%3Crect%20x%3D%22246%22%20y%3D%22408%22%20width%3D%22372%22%20height%3D%22398%22%20rx%3D%2222%22%2F%3E%3Crect%20x%3D%22656%22%20y%3D%22408%22%20width%3D%22362%22%20height%3D%22398%22%20rx%3D%2222%22%2F%3E%3Crect%20x%3D%221058%22%20y%3D%22408%22%20width%3D%22370%22%20height%3D%22398%22%20rx%3D%2222%22%2F%3E%3C%2Fg%3E%3C%2Fmask%3E%3Crect%20width%3D%221672%22%20height%3D%22941%22%20fill%3D%22%23fff%22%20mask%3D%22url(%23m)%22%2F%3E%3C%2Fsvg%3E"), linear-gradient(90deg, #fff calc(50% - min(88.84svh, 50vw)), transparent calc(50% - min(88.84svh, 50vw)), transparent calc(50% + min(88.84svh, 50vw)), #fff calc(50% + min(88.84svh, 50vw))); mask-size: 100% 100%, 0 0; -webkit-mask-size: 100% 100%, 0 0; }
-  .steps-head { position: absolute; left: 20%; right: 20%; top: 11.5%; max-width: none; padding: 0; z-index: 2; }
-  .steps-eyebrow { font-size: calc(.9 * var(--su)); margin-bottom: calc(1.2 * var(--su)); }
-  .steps-eyebrow i { width: calc(3.2 * var(--su)); }
-  .steps-head h2 { font-size: calc(3.5 * var(--su)); margin-bottom: calc(.8 * var(--su)); }
-  .steps-intro { font-size: calc(1.1 * var(--su)); }
-  .steps { display: contents; }
-  .step { position: absolute; top: 43.4%; height: 42.3%; padding: calc(2.6 * var(--su)) calc(1.8 * var(--su)) calc(1.6 * var(--su)); background: none; border: 0; border-radius: 0; z-index: 2; }
-  .step-1 { left: 14.7%; width: 22.3%; } .step-2 { left: 39.2%; width: 21.7%; } .step-3 { left: 63.3%; width: 22.1%; }
-  .step-num { width: calc(3 * var(--su)); height: calc(3 * var(--su)); font-size: calc(1.05 * var(--su)); }
-  .step-art { height: calc(11.5 * var(--su)); margin-bottom: calc(.6 * var(--su)); }
-  .step-art img { display: none; }   /* the picture already carries the illustrations */
-  .step h3 { font-size: calc(1.55 * var(--su)); margin-bottom: calc(.5 * var(--su)); }
-  .step p { font-size: calc(.95 * var(--su)); line-height: 1.45; margin-bottom: calc(.9 * var(--su)); }
-  .step-link { font-size: calc(.95 * var(--su)); padding: calc(.55 * var(--su)) calc(1.2 * var(--su)); gap: calc(.7 * var(--su)); }
-  .steps-cta { position: absolute; left: 0; right: 0; top: 88.2%; padding: 0; z-index: 2; }
-  .steps-cta .btn-glow { height: calc(3.6 * var(--su)); padding: 0 calc(2 * var(--su)); font-size: calc(1.15 * var(--su)); }
+  .section.section-steps { display: flex; align-items: center; min-height: 100vh; min-height: 100svh;
+    padding: calc(var(--header-h) + 8px) 0 clamp(32px, 5vh, 56px); background-size: 100% 100%, cover; background-position: 0 0, 100% 100%; }
+  .steps-head { max-width: 1000px; }
+  .steps { grid-template-columns: repeat(3, 1fr); gap: clamp(20px, 2.2vw, 32px); margin-top: clamp(36px, 6vh, 64px); }
+  .step { padding: clamp(40px, 3.2vw, 48px) clamp(20px, 1.8vw, 28px) clamp(20px, 1.8vw, 28px); }
+  .step-art { height: clamp(110px, 18vh, 160px); }
+  .step h3 { font-size: clamp(1.25rem, 1.6vw, 1.6rem); }
+  .step p { font-size: clamp(.92rem, 1vw, 1rem); }
+  .steps-cta { padding-top: clamp(24px, 4vh, 44px); }
 }
 @media (prefers-reduced-motion: reduce) {
-  .steps-strings path { animation: none; stroke-dashoffset: 0; }
-  .steps-strings .str-nodes { display: none; }
   .step-art img { animation: none; }
 }
 
@@ -865,29 +847,8 @@ p { margin: 0; }
   /* snap positions must be the exact section tops: no header offset here (the header floats over the section top) */
   .hero { height: 100vh; height: 100svh; min-height: 0; }
   .section.section-about { height: 100vh; height: 100svh; }
-  .section.section-why, .section.section-steps, .section.section-explore { height: 100vh; height: 100svh; overflow: hidden; }
+  .section.section-why, .section.section-explore { height: 100vh; height: 100svh; overflow: hidden; }
   .section-explore .explore-grid { aspect-ratio: auto; height: 100%; }
-}
-
-@media (min-width: 921px) and (min-height: 620px) {
-  /* Getting started: the 16:9 frame is wider-than-tall on most screens; trim mostly from the top (empty sky) so the
-     cards and the button stay in view */
-  /* Getting started: the picture (with its painted cards and illustrations) keeps its 16:9 shape, scaled to the
-     viewport height and centred; the live text sits on the painted cards; the button goes under the frame */
-  .section.section-steps { display: grid; place-items: center; background: radial-gradient(60% 70% at 50% 60%, #0a2a6a 0%, #061a44 45%, #03091a 100%); }
-  .section.section-steps::before, .section.section-steps::after { content: ""; position: absolute; top: 0; bottom: 0; width: 50%; z-index: 0; background: linear-gradient(180deg, #02060f 0%, #061636 40%, #0b2f70 62%, #0a2558 80%, #040d22 100%); }
-  .section.section-steps::before { left: 0; } .section.section-steps::after { right: 0; }
-  .steps-frame { z-index: 1; }
-  /* sized by the section height so it can never overflow it: height = min(100svh, 56.28vw), width follows 16:9 */
-  .steps-frame { position: relative; inset: auto; height: min(100svh, 56.28vw); width: auto; aspect-ratio: 1672 / 941; max-width: 100%; --su: min(1vw, 1.7768svh); }
-  .steps-scene { object-fit: fill; object-position: 50% 50%; }
-
-  .steps-head { top: 11.5%; }
-  .steps-head h2 { font-size: calc(3.5 * var(--su)); }
-  .step { top: 43.4%; height: 42.3%; }
-  .step-art { height: calc(11.5 * var(--su)); }
-  .steps-cta { top: auto; bottom: 1.6%; }
-  .steps-cta .btn-glow { height: calc(3.3 * var(--su)); padding: 0 calc(1.8 * var(--su)); font-size: calc(1.05 * var(--su)); }
 }
 
 /* =========================================================
@@ -922,34 +883,6 @@ p { margin: 0; }
   .nav-links a::after { display: none; }
   .nav-links a { display: flex; gap: 10px; }
   .nav-links a.active { color: var(--teal); }
-}
-
-/* =========================================================
-   Getting started: wider-than-16:9 screens. The frame is centred at the viewport height, so the picture carries
-   on past both of its edges: each side shows the picture mirrored at the frame's edge (so the sky and the earth's
-   rim join without a seam), fading darker towards the far edge of the screen.
-   ========================================================= */
-.steps-wide { display: none; }
-@media (min-width: 921px) and (min-height: 620px) {
-  /* The copy is the picture scaled to the viewport width (so it reaches both screen edges) and placed so that the
-     earth's rim is at the same height where it crosses the frame's edge: the rim keeps curving down past the frame
-     instead of stopping. top = 0.281 x frame height - 0.158vw (from the rim's slope near the picture's edge; the
-     frame is centred, so the copy coincides with it exactly when the frame already fills the width). A touch of
-     blur keeps the eye on the frame. */
-  .steps-wide { display: block; position: absolute; left: 50%; top: calc(28.1% - 15.8vw); width: calc(100vw + 16px); height: calc(56.28vw + 9px);
-    translate: -50% 0; z-index: 0; pointer-events: none; background: url("../img/steps/scene.jpg?v=20261021c") center / 100% 100% no-repeat;
-    }
-  /* the frame's picture feathers out at both sides so it blends into the copy; the painted cards start at 14.7% */
-  .steps-scene { mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent); -webkit-mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent); }
-}
-
-/* Getting started: the light strings run from one screen edge to the other. The SVG is the viewport's width, centred on
-   the frame; the mask's card cut-outs are sized to the frame (min(177.68svh, 100vw) wide) and the strip outside the frame
-   is left fully visible. */
-@media (min-width: 921px) and (min-height: 620px) {
-  .steps-strings { left: 50%; width: 100vw; translate: -50% 0; z-index: 1;
-    mask-size: min(177.68svh, 100vw) 100%, 100% 100%; -webkit-mask-size: min(177.68svh, 100vw) 100%, 100% 100%;
-    mask-position: center, 0 0; -webkit-mask-position: center, 0 0; mask-repeat: no-repeat; -webkit-mask-repeat: no-repeat; }
 }
 
 /* =========================================================
@@ -1211,8 +1144,6 @@ body.rd-open { overflow: hidden; }
   .explore-go { width: 40px; height: 40px; }
   .explore-intro h2 { font-size: 2.2rem; }
 
-  /* Getting started: less empty sky above the heading */
-  .steps-scene { height: 38vw; }
 
   /* Footer: the two link lists side by side; brand full width */
   .site-footer { padding: 56px 0 28px; }
