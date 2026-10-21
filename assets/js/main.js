@@ -56,119 +56,6 @@
     items.forEach(function (el) { el.classList.add("visible"); });
   }
 
-  // Message form (the enquiry modal): inline validation per field, live counter, sending and
-  // success states; both post to api/contact.php. Returns { reset } so the modal can clear the form when it closes.
-  var wireMessageForm = function (form) {
-    var status = form.querySelector(".form-status");
-    var success = form.querySelector(".cx-success");
-    var setStatus = function (kind, text) { status.className = "form-status" + (kind ? " " + kind : ""); status.textContent = text; };
-    var rules = {
-      name: function (v) { return v.trim().length >= 2 ? "" : "Please enter your name."; },
-      email: function (v) { return /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v.trim()) ? "" : "Please enter a valid email address."; },
-      subject: function (v) { return v.trim().length >= 3 ? "" : "Please enter a subject."; },
-      message: function (v) { return v.trim().length >= 10 ? "" : "Please write at least 10 characters."; }
-    };
-    var fieldBox = function (name) { return form.querySelector('.cx-field[data-field="' + name + '"]'); };
-    var showError = function (name, msg) {
-      var box = fieldBox(name); if (!box) return;
-      box.classList.toggle("is-invalid", !!msg); box.classList.toggle("is-valid", !msg);
-      var err = box.querySelector(".cx-error"); if (err) err.textContent = msg || "";
-    };
-    var validate = function (name, value) { var msg = rules[name] ? rules[name](value) : ""; showError(name, msg); return !msg; };
-    Object.keys(rules).forEach(function (name) {
-      var el = form.elements[name]; if (!el) return;
-      var touched = false;
-      el.addEventListener("blur", function () { touched = true; validate(name, el.value); });
-      el.addEventListener("input", function () { if (touched || fieldBox(name).classList.contains("is-invalid")) validate(name, el.value); });
-      el.addEventListener("change", function () { if (touched) validate(name, el.value); });
-    });
-    var msgEl = form.elements.message, count = form.querySelector(".cx-count span"), countWrap = form.querySelector(".cx-count");
-    var updateCount = function () {
-      if (!msgEl || !count) return;
-      count.textContent = msgEl.value.length; countWrap.classList.toggle("near", msgEl.value.length > 1800);
-    };
-    if (msgEl && count) { msgEl.addEventListener("input", updateCount); updateCount(); }
-    var clearFields = function () {
-      form.reset(); updateCount(); setStatus("", "");
-      form.querySelectorAll(".cx-field").forEach(function (b) { b.classList.remove("is-valid", "is-invalid"); });
-    };
-    var btn = form.querySelector(".cx-submit"), btnText = form.querySelector(".cx-btn-text"), btnLabel = btnText.textContent;
-    form.addEventListener("submit", function (e) {
-      e.preventDefault();
-      var ok = true, first = null;
-      Object.keys(rules).forEach(function (name) { if (!validate(name, form.elements[name].value)) { ok = false; first = first || form.elements[name]; } });
-      if (!ok) { setStatus("err", "Please fix the highlighted fields."); if (first) first.focus(); return; }
-      btn.disabled = true; form.classList.add("is-sending"); btnText.textContent = "Sending"; setStatus("", "");
-      fetch(form.getAttribute("action"), { method: "POST", body: new FormData(form), headers: { Accept: "application/json" } })
-        .then(function (r) { return r.json().catch(function () { return { ok: false, error: "Unexpected response from the server." }; }); })
-        .then(function (data) {
-          if (data.ok) {
-            clearFields();
-            success.hidden = false; success.setAttribute("tabindex", "-1"); success.focus();
-          } else {
-            if (data.fields) Object.keys(data.fields).forEach(function (k) { showError(k, data.fields[k]); });
-            setStatus("err", data.error || "Something went wrong. Please try again.");
-          }
-        })
-        .catch(function () { setStatus("err", "Network error. Please check your connection and try again."); })
-        .finally(function () { btn.disabled = false; form.classList.remove("is-sending"); btnText.textContent = btnLabel; });
-    });
-    var again = form.querySelector(".cx-again:not([data-enquiry-close])");
-    if (again) again.addEventListener("click", function () { success.hidden = true; setStatus("", ""); form.elements.name.focus(); });
-    return { reset: function () { clearFields(); success.hidden = true; } };
-  };
-
-  // Enquiry modal: opened by every [data-enquiry] (header button, phone menu), closed by its buttons, Escape or a
-  // click on the backdrop. Focus returns to the opener. Browsers without <dialog> go to the How it works section instead.
-  var enq = document.getElementById("enquiry-modal");
-  var enqForm = document.getElementById("enquiry-form");
-  var openers = document.querySelectorAll("[data-enquiry]");
-  if (enq && enqForm && typeof enq.showModal === "function") {
-    var enqCtl = wireMessageForm(enqForm);
-    var enqOpener = null;
-    var openEnq = function (e) {
-      e.preventDefault();
-      enqOpener = e.currentTarget;
-      setMenu(false);
-      enq.showModal();
-      document.body.classList.add("enq-open");
-      setTimeout(function () { enqForm.elements.name.focus(); }, 60);
-    };
-    Array.prototype.forEach.call(openers, function (b) { b.addEventListener("click", openEnq); });
-    enq.querySelectorAll("[data-enquiry-close]").forEach(function (b) { b.addEventListener("click", function () { enq.close(); }); });
-    enq.addEventListener("click", function (e) { if (e.target === enq) enq.close(); });
-    enq.addEventListener("close", function () {
-      document.body.classList.remove("enq-open");
-      enqCtl.reset();
-      if (enqOpener && enqOpener.focus) enqOpener.focus();
-    });
-  } else {
-    Array.prototype.forEach.call(openers, function (b) { b.addEventListener("click", function () { location.hash = "#get-started"; }); });
-  }
-
-  // Newsletter: posts to api/subscribe.php and shows the answer next to the field.
-  var sub = document.querySelector("form.subscribe");
-  if (sub) {
-    sub.setAttribute("action", "api/subscribe.php");
-    var note = document.createElement("p");
-    note.className = "sub-status"; note.setAttribute("role", "status"); note.setAttribute("aria-live", "polite");
-    sub.appendChild(note);
-    sub.addEventListener("submit", function (e) {
-      e.preventDefault();
-      var input = sub.querySelector("input[name=email]"), btn = sub.querySelector("button");
-      btn.disabled = true; note.className = "sub-status"; note.textContent = "Subscribing…";
-      fetch(sub.getAttribute("action"), { method: "POST", body: new FormData(sub), headers: { Accept: "application/json" } })
-        .then(function (r) { return r.json().catch(function () { return { ok: false }; }); })
-        .then(function (data) {
-          note.className = "sub-status " + (data.ok ? "ok" : "err");
-          note.textContent = data.ok ? data.message : (data.error || "Could not subscribe. Please try again.");
-          if (data.ok) input.value = "";
-        })
-        .catch(function () { note.className = "sub-status err"; note.textContent = "Network error. Please try again."; })
-        .finally(function () { btn.disabled = false; });
-    });
-  }
-
   document.getElementById("year").textContent = new Date().getFullYear();
 
   // Explore list: all rows closed; a row opens only while hovered or focused, and closes when the pointer leaves
@@ -233,9 +120,6 @@
     });
     reader.querySelectorAll("[data-reader-close]").forEach(function (b) { b.addEventListener("click", function () { reader.close(); }); });
     reader.addEventListener("click", function (e) { if (e.target === reader) reader.close(); });
-    // "Ask us a question" closes the reader first, then the enquiry modal opens from its own [data-enquiry] handler
-    var ask = reader.querySelector(".rd-ask");
-    if (ask) ask.addEventListener("click", function () { rdOpener = null; reader.close(); }, true);
     reader.addEventListener("close", function () {
       document.body.classList.remove("rd-open");
       if (rdOpener) rdOpener.focus();
