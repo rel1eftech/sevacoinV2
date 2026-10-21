@@ -18,8 +18,8 @@
 
   // The real SEVA logo for the back face, found next to this script (assets/coin -> assets/brand)
   var LOGO_URL = (function () {
-    try { var s = root.document && root.document.currentScript; return new URL("../brand/seva-coin-logo-white.png", s ? s.src : root.location.href).href; }
-    catch (e) { return "assets/brand/seva-coin-logo-white.png"; }
+    try { var s = root.document && root.document.currentScript; return new URL("../brand/seva-coin-logo-white.webp", s ? s.src : root.location.href).href; }
+    catch (e) { return "assets/brand/seva-coin-logo-white.webp"; }
   })();
 
   var LABEL = "SEVA Coin: a platinum and navy coin with the SEVA three-line E on the front and the SEVA wordmark on the back";
