@@ -47,13 +47,13 @@
   var f=d.getElementsByTagName(s)[0],j=d.createElement(s);j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer',window.SEVA_CONFIG);</script>
 
   <!-- Hero image first (item 9) -->
-  <link rel="preload" as="image" href="assets/img/globe.webp?v=20261021" fetchpriority="high">
+  <link rel="preload" as="image" href="assets/img/globe.webp?v=20261021c" imagesrcset="assets/img/globe-900.webp?v=20261021c 900w, assets/img/globe.webp?v=20261021c 1672w" imagesizes="(max-width: 920px) 140vw, 88vw" fetchpriority="high">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/coin/seva-coin.css?v=20261017a">
-  <link rel="stylesheet" href="assets/css/style.css?v=20261021b">
+  <link rel="stylesheet" href="assets/css/style.css?v=20261021c">
 
   <!-- Three.js for the 3D SevaCoin scenes (assets/js/scene.js). If it fails to load, the CSS artwork stays in place. -->
   <script type="importmap">
@@ -209,7 +209,7 @@
   <header class="site-header" id="top">
     <div class="container nav">
       <a href="#hero" class="brand" aria-label="SEVA Coin home">
-        <img class="seva-logo seva-logo-mark" src="assets/brand/seva-coin-logo-white.webp?v=20261021" width="1038" height="427" alt="">
+        <img class="seva-logo seva-logo-mark" src="assets/brand/seva-coin-logo-white.webp?v=20261021c" width="420" height="173" alt="">
       </a>
 
       <!-- main.js marks the link of the section in view with .active (the glowing underline) -->
@@ -262,7 +262,7 @@
            every 0.36s), its node lights as the tip arrives and a SevaCoin lands on that node; coins spread over
            the globe left and right, nearest first. Small coins: 3D from the nodes below (data-coin), CSS fallback from main.js. -->
       <div class="globe-fixed">
-        <img class="globe" src="assets/img/globe.webp?v=20261021" width="1672" height="941" alt="" fetchpriority="high">
+        <img class="globe" src="assets/img/globe.webp?v=20261021c" srcset="assets/img/globe-900.webp?v=20261021c 900w, assets/img/globe.webp?v=20261021c 1672w" sizes="(max-width: 920px) 140vw, 88vw" width="1672" height="941" alt="" fetchpriority="high">
         <svg class="network" viewBox="0 0 1672 941" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
           <defs><filter id="net-blur" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="4"/></filter></defs>
           <g class="links">
@@ -365,7 +365,7 @@
 
         <div class="about-scene" aria-hidden="true">
           <div class="about-stage">
-            <img class="about-coin-fallback" src="assets/img/coin.webp?v=20261021" width="1254" height="1254" alt="" loading="lazy">
+            <img class="about-coin-fallback" src="assets/img/coin.webp?v=20261021c" width="900" height="900" alt="" loading="lazy">
             <canvas class="scene-3d" data-scene="coin" data-radius="0.36" data-zoom="1.5" data-ring-scale="0.8" data-coin-y="0.14" data-theme="light" data-showcase></canvas>
           </div>
           <!-- floating glass tiles: health record, protection, community, documents -->
@@ -387,7 +387,7 @@
               <a href="#read-data" class="about-go" data-read="data" aria-haspopup="dialog" aria-controls="explore-reader" aria-label="Learn more about secure patient data exchange">→</a>
             </div>
             <div class="about-art" aria-hidden="true">
-              <img class="about-art-img" src="assets/img/cards/photo-data.jpg?v=20261021" width="226" height="250" alt="Clinician reviewing a patient record on a tablet" loading="lazy">
+              <img class="about-art-img" src="assets/img/cards/photo-data.jpg?v=20261021c" width="226" height="250" alt="Clinician reviewing a patient record on a tablet" loading="lazy">
             </div>
           </article>
 
@@ -402,7 +402,7 @@
               <a href="#read-wellness" class="about-go" data-read="wellness" aria-haspopup="dialog" aria-controls="explore-reader" aria-label="Learn more about wellness program incentives">→</a>
             </div>
             <div class="about-art" aria-hidden="true">
-              <img class="about-art-img" src="assets/img/cards/photo-wellness.jpg?v=20261021" width="221" height="250" alt="Person exercising outdoors as part of a wellness programme" loading="lazy">
+              <img class="about-art-img" src="assets/img/cards/photo-wellness.jpg?v=20261021c" width="221" height="250" alt="Person exercising outdoors as part of a wellness programme" loading="lazy">
             </div>
           </article>
 
@@ -417,7 +417,7 @@
               <a href="#read-governance" class="about-go" data-read="governance" aria-haspopup="dialog" aria-controls="explore-reader" aria-label="Learn more about community governance">→</a>
             </div>
             <div class="about-art" aria-hidden="true">
-              <img class="about-art-img" src="assets/img/cards/photo-community.jpg?v=20261021" width="184" height="250" alt="Group of people in a community meeting" loading="lazy">
+              <img class="about-art-img" src="assets/img/cards/photo-community.jpg?v=20261021c" width="184" height="250" alt="Group of people in a community meeting" loading="lazy">
             </div>
           </article>
         </div>
@@ -436,8 +436,8 @@
       <div class="why-frame">
         <div class="why-tilt">
           <div class="why-stage" aria-hidden="true">
-            <img class="why-scene" src="assets/img/why/scene.jpg?v=20261021" width="1672" height="941" alt="" loading="lazy">
-            <img class="why-center" src="assets/img/why/center.jpg?v=20261021" width="720" height="941" alt="" loading="lazy">
+            <img class="why-scene" src="assets/img/why/scene.jpg?v=20261021c" width="1672" height="941" alt="" loading="lazy">
+            <img class="why-center" src="assets/img/why/center.jpg?v=20261021c" width="720" height="941" alt="" loading="lazy">
             <div class="why-floor"><div class="why-ground"><i class="why-grid"></i><i class="why-rings"></i><i class="why-rings why-rings-2"></i></div></div>
             <!-- 3D orbit rings with glowing balls, turning behind the phone, coin and podium (Three.js) -->
             <canvas class="scene-3d" data-scene="ring" data-cx="0.5" data-cy="0.47" data-rings="0.215:1.25:-0.3:0.22:2;0.28:1.05:0.4:-0.15:3" data-coin="0.5813,0.479,0.109,0.206" data-light></canvas>
@@ -483,7 +483,7 @@
         <!-- wider-than-16:9 screens: a copy of the picture scaled to the full width sits behind the frame, lined up so
              the earth's rim carries on past both edges; the frame's own picture fades into it at the sides (CSS) -->
         <i class="steps-wide" aria-hidden="true"></i>
-        <picture aria-hidden="true"><source media="(min-width: 921px)" srcset="assets/img/steps/scene.jpg?v=20261021"><img class="steps-scene" src="assets/img/steps/sky.jpg?v=20261021" width="1672" height="400" alt="" loading="lazy"></picture>
+        <picture aria-hidden="true"><source media="(min-width: 921px)" srcset="assets/img/steps/scene.jpg?v=20261021c"><img class="steps-scene" src="assets/img/steps/sky.jpg?v=20261021c" width="1672" height="400" alt="" loading="lazy"></picture>
         <svg class="steps-strings" viewBox="0 0 1672 941" preserveAspectRatio="none" aria-hidden="true">
           <defs><filter id="str-blur" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="3"/></filter></defs>
           <path class="str-glow" d="M-40 640 C 200 560 380 520 640 560 S 1120 640 1712 520" style="--d:-1.7s"/><path id="str1" class="str" d="M-40 640 C 200 560 380 520 640 560 S 1120 640 1712 520" style="--d:-1.7s"/>
@@ -556,7 +556,7 @@
       <div class="mission-bg" aria-hidden="true"><i class="mission-cross mission-cross-l"></i><i class="mission-cross mission-cross-r"></i></div>
       <div class="container mission-wrap">
         <figure class="mission-word reveal">
-          <img class="sv-word" src="assets/brand/seva-logo-mark.webp?v=20261021" width="1038" height="309" alt="SEVA" loading="lazy">
+          <img class="sv-word" src="assets/brand/seva-logo-mark.webp?v=20261021c" width="900" height="268" alt="SEVA" loading="lazy">
         </figure>
 
         <div class="mission-grid">
@@ -749,21 +749,21 @@
           <ul class="wear-grid">
             <li class="wear-card reveal">
               <a href="https://www.sevawear.com/" target="_blank" rel="noopener">
-                <span class="wear-art"><img src="assets/img/apparel/scrubs.jpg?v=20261021" width="396" height="222" loading="lazy" alt="Navy SevaWear scrub top on a marble stand (placeholder image)"></span>
+                <span class="wear-art"><img src="assets/img/apparel/scrubs.jpg?v=20261021c" width="396" height="222" loading="lazy" alt="Navy SevaWear scrub top on a marble stand (placeholder image)"></span>
                 <span class="wear-body"><span><b>Scrubs</b><small>For long shifts on the ward</small></span><span class="wear-chev" aria-hidden="true">›</span></span>
                 <span class="sr-only">View scrubs on SevaWear (opens in a new tab)</span>
               </a>
             </li>
             <li class="wear-card reveal">
               <a href="https://www.sevawear.com/" target="_blank" rel="noopener">
-                <span class="wear-art"><img src="assets/img/apparel/jacket.jpg?v=20261021" width="395" height="222" loading="lazy" alt="Navy SevaWear zip jacket on a marble stand (placeholder image)"></span>
+                <span class="wear-art"><img src="assets/img/apparel/jacket.jpg?v=20261021c" width="395" height="222" loading="lazy" alt="Navy SevaWear zip jacket on a marble stand (placeholder image)"></span>
                 <span class="wear-body"><span><b>Jacket</b><small>A clean layer over scrubs</small></span><span class="wear-chev" aria-hidden="true">›</span></span>
                 <span class="sr-only">View jackets on SevaWear (opens in a new tab)</span>
               </a>
             </li>
             <li class="wear-card reveal">
               <a href="https://www.sevawear.com/" target="_blank" rel="noopener">
-                <span class="wear-art"><img src="assets/img/apparel/tshirt.jpg?v=20261021" width="396" height="222" loading="lazy" alt="White SevaWear t-shirt on a marble stand (placeholder image)"></span>
+                <span class="wear-art"><img src="assets/img/apparel/tshirt.jpg?v=20261021c" width="396" height="222" loading="lazy" alt="White SevaWear t-shirt on a marble stand (placeholder image)"></span>
                 <span class="wear-body"><span><b>T-shirt</b><small>Everyday tee with the SEVA logo</small></span><span class="wear-chev" aria-hidden="true">›</span></span>
                 <span class="sr-only">View t-shirts on SevaWear (opens in a new tab)</span>
               </a>
@@ -1026,7 +1026,7 @@
       <div class="footer-brand">
         <a href="#hero" class="brand" aria-label="SEVA Coin home, back to top">
           <span class="seva-coin footer-coin" data-seva-coin data-static data-label="SEVA Coin"></span>
-          <img class="seva-logo" src="assets/brand/seva-coin-logo-white.webp?v=20261021" width="1038" height="427" alt="">
+          <img class="seva-logo" src="assets/brand/seva-coin-logo-white.webp?v=20261021c" width="420" height="173" alt="">
         </a>
         <p>Secure, transparent and community-driven. Empowering healthier lives through blockchain.</p>
         <p class="footer-parent">SEVA Coin is backed by <a href="https://www.sevahealthcare.com/" target="_blank" rel="noopener">a pain management network<span class="sr-only"> (opens in a new tab)</span></a> in Tulsa, Dallas and New Mexico, building healthcare equity.</p>
@@ -1072,7 +1072,7 @@
       switcher_horizontal_position: "inline"
     };
   </script>
-  <script src="assets/coin/seva-coin.js?v=20261021" defer></script>
+  <script src="assets/coin/seva-coin.js?v=20261021c" defer></script>
   <script src="assets/js/main.js?v=20261017b" defer></script>
   <script src="https://cdn.gtranslate.net/widgets/latest/dwf.js" defer></script>
   <script type="module" src="assets/js/scene.js?v=20261017b"></script>

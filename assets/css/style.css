@@ -933,7 +933,7 @@ p { margin: 0; }
      frame is centred, so the copy coincides with it exactly when the frame already fills the width). A touch of
      blur keeps the eye on the frame. */
   .steps-wide { display: block; position: absolute; left: 50%; top: calc(28.1% - 15.8vw); width: calc(100vw + 16px); height: calc(56.28vw + 9px);
-    translate: -50% 0; z-index: 0; pointer-events: none; background: url("../img/steps/scene.jpg?v=20261021") center / 100% 100% no-repeat;
+    translate: -50% 0; z-index: 0; pointer-events: none; background: url("../img/steps/scene.jpg?v=20261021c") center / 100% 100% no-repeat;
     }
   /* the frame's picture feathers out at both sides so it blends into the copy; the painted cards start at 14.7% */
   .steps-scene { mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent); -webkit-mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent); }
