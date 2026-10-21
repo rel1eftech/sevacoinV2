@@ -25,7 +25,7 @@ AddDefaultCharset UTF-8
   RewriteRule ^ %1 [R=301,L]
 
   # repository folders that are not part of the website
-  RewriteRule ^(docs|scripts|\.git|node_modules)(/|$) - [R=404,L]
+  RewriteRule ^(docs|scripts|coin|\.git|node_modules)(/|$) - [R=404,L]
 </IfModule>
 
 # ---------- Files that must never be served (item 11) ----------

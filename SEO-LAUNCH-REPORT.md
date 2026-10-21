@@ -16,7 +16,7 @@ Run on 21 October 2026 against the SevaCoin repository (static single-page site,
 | 4 | On-page SEO | ✅ | New 56-char title and 152-char description; one H1; alt text on the three content photos (the rest are decorative with `alt=""`); FAQ already present (reader panel) | `index.html` |
 | 5 | Schema, OG, llms.txt | ✅ | `@graph` with Organization, WebSite, WebPage, FAQPage (8 questions); BreadcrumbList on the two inner pages; full OG + Twitter set; generated 1200×630 OG image; `llms.txt` curated, `llms-full.txt` generated from the page by `scripts/build-llms.js` | `index.html`, `assets/brand/og-image.jpg`, `llms.txt`, `llms-full.txt`, `scripts/build-llms.js` |
 | 6 | GBP & NAP | ✅ doc / 🔲 data pending | No address or phone exists on the site, so Organization (not LocalBusiness) schema; setup guide written with the 712-char description and every missing value as TODO | `docs/GBP-SETUP.md` |
-| 7 | Social links | ⚠️ | No social URLs in the brief. The three community icons (Twitter, Reddit, Discord) keep `href="#"` with `rel="noopener noreferrer"` and an aria-label saying the link is coming; schema has no `sameAs` | `index.html` lines ~577-583 |
+| 7 | Social links | ✅ | No social URLs in the brief, so the three placeholder community icons (Twitter, Reddit, Discord, all `href="#"`) were removed per the rule "remove icons for networks not in the brief"; the seven placeholder footer links were replaced with real in-page and partner links. Add icons and schema `sameAs` back once the profile URLs exist | `index.html` |
 | 8 | Forms & notifications | N/A | No forms remain on the site | |
 | 9 | Mobile, performance, SSL, backup | ✅ | Images: 2 PNGs over 2 MB and 5 smaller PNGs converted to WebP, JPEGs recompressed with mozjpeg, every image resized to its display size (logos 420 px, coin 900 px), a 900 px globe variant served to phones via srcset, favicons repacked: **5.9 MB → 0.94 MB (−84%, now including the new OG image and favicon set)**; 11 unused images deleted; the video re-encoded with ffmpeg (1080p H.264 CRF 29, fast-start): **16.1 MB → 4.4 MB**; width/height on every local image; lazy-loading below the fold; hero image preloaded; favicon set (ico, svg, 32/192/512 png, apple-touch 180) and `site.webmanifest`; one-year immutable caching on versioned assets; backup/restore documented and tested | `assets/img/**`, `assets/brand/**`, `favicon.ico`, `site.webmanifest`, `index.html`, `.htaccess`, `docs/SECURITY.md` |
 | 10 | Form security | N/A | No input endpoints exist | |
@@ -42,8 +42,8 @@ No build step or linter exists in this repo; `node --check` passes on every scri
 | Google Search Console and Bing verification codes | commented `<meta>` tags in `index.html` `<head>` (or DNS TXT) |
 | Legal business name, registered address, country | `privacy.html`, `docs/GBP-SETUP.md` |
 | Public phone and email (NAP), map coordinates, hours, GBP category | `docs/GBP-SETUP.md`, `llms.txt`, footer and schema once known |
-| Social profile URLs for Twitter, Reddit, Discord (or remove the icons) | `index.html` community links; add to schema `sameAs` |
-| Seven footer placeholder links: Buy & Sell, Development, Work, Portfolio, Terms, Disclosures, Latest News | `index.html` footer (`href="#"`) |
+| Social profile URLs: when they exist, add icons to the mission section and the URLs to schema `sameAs` (removed for launch) | `index.html` |
+| Footer: the template links Buy & Sell, Development, Work, Portfolio, Terms, Disclosures and Latest News were replaced with real links; add Terms or Disclosures pages back when they are written | `index.html` footer |
 | Privacy contact email, security contact email | `privacy.html`, `cookies.html`, `.well-known/security.txt` |
 | Applicable privacy laws and the consent-banner decision (the site offers 9 non-English languages, so GDPR visitors are likely) | `privacy.html`, `cookies.html`, `docs/SECURITY.md` |
 | Legal review of both policy drafts | `privacy.html`, `cookies.html` |
@@ -89,7 +89,7 @@ Accepted risks: unpinned GTranslate loader, `'unsafe-inline'` scripts in CSP, Ap
 7. Set DNS: SPF (`v=spf1 -all` if nothing sends mail), DMARC `p=none` with a reporting address, DKIM if a mail provider exists, CAA for the certificate authority.
 8. Have the privacy and cookie policies reviewed; fill every `[[TODO]]` in them.
 9. Scan with securityheaders.com, Mozilla Observatory and SSL Labs (target A). Switch CSP to enforcing after a week of clean reports; add `; preload` to HSTS and submit to hstspreload.org only when every subdomain is HTTPS.
-10. Replace the placeholder footer and community links, or remove them.
+10. (done: placeholder links removed)
 11. Run `docs/AI-VISIBILITY-TEST.md` 7 to 14 days after launch.
 
 ## 5. Post-launch 30-day plan
