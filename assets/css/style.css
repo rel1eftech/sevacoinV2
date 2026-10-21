@@ -239,6 +239,8 @@ p { margin: 0; }
 .about-head p { color: #5b6b7c; font-size: 1.1rem; line-height: 1.55; max-width: 620px; }
 /* the scene: globe behind, the coin and podium in front, glass tiles floating around */
 .about-scene { position: relative; width: min(64%, 360px); aspect-ratio: 1.16; margin: 10px auto 0; }
+/* phones: the coin-on-podium scene is desktop only */
+@media (max-width: 920px) { .about-scene { display: none; } }
 .about-globe {
   position: absolute; left: 46%; top: 0; width: 52%; opacity: .42; z-index: 0;
   mask-image: radial-gradient(circle at 50% 50%, #000 34%, transparent 58%);
@@ -363,6 +365,8 @@ p { margin: 0; }
 .why-stage { position: relative; width: 100%; overflow: hidden; }
 .why-scene, .why-floor, .why-screen, .why-side, .why-stage > .scene-3d { display: none; }
 .why-center { display: block; width: 100%; height: auto; }
+/* phones: the phone-and-coin artwork and the 3D stage are desktop only; the cards carry the section */
+@media (max-width: 920px) { .why-stage { display: none; } }
 /* the floor: a plane in perspective with a faint grid and glowing rings spreading out from under the podium */
 .why-ground {
   position: absolute; left: -30%; right: -30%; top: 63%; height: 90%; pointer-events: none;
@@ -1409,7 +1413,8 @@ body.rd-open { overflow: hidden; }
 @keyframes hero-coin-in { from { opacity: 0; transform: scale(.4) translateY(30px); } to { opacity: 1; transform: none; } }
 .hero-coin .sc-btn { color: #dbeaf5; background: rgba(6, 22, 44, .78); border-color: rgba(154, 210, 226, .45); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); }
 .hero-coin .sc-btn:hover { color: #12304f; background: #9ad2e2; }
-@media (max-width: 920px) { .hero-coin { --hc: 220px; } }
+@media (max-width: 920px) { .hero-coin { --hc: 150px; } }
+@media (max-width: 480px) { .hero-coin { --hc: 132px; } }
 @media (prefers-reduced-motion: reduce) { .hero-coin .sc-stage { animation: none; } }
 
 .section.section-supply { padding: 96px 0; background: linear-gradient(180deg, #f3f8fb 0%, #ffffff 100%); color: var(--text); }
