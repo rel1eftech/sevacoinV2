@@ -1416,3 +1416,20 @@ body.rd-open { overflow: hidden; }
 html.translated-ltr .nav-links, html.translated-rtl .nav-links { gap: clamp(10px, 1.2vw, 18px); }
 html.translated-ltr .nav-links a, html.translated-rtl .nav-links a { font-size: clamp(12px, .95vw, 14px); }
 html.translated-ltr .nav-actions .btn-primary, html.translated-rtl .nav-actions .btn-primary { max-width: 190px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+/* ---------- Giving back · Valor to Virtue ---------- */
+.section-give { background: var(--ink); color: var(--on-dark); }
+.give-grid { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 48px 64px; align-items: center; }
+.section-give h2 { color: #fff; }
+.give-lead { margin: 18px 0 0; color: var(--on-dark-muted); font-size: 1.1rem; max-width: 560px; }
+.give-list { list-style: none; margin: 32px 0 0; padding: 0; border-top: 1px solid var(--line-dark); }
+.give-list li { display: grid; gap: 6px; padding: 18px 0; border-bottom: 1px solid var(--line-dark); }
+.give-list b { color: #fff; font-size: 1.05rem; }
+.give-list span { color: var(--on-dark-muted); }
+.give-card { background: var(--ink-3); border: 1px solid var(--line-dark); border-radius: var(--radius); padding: clamp(28px, 3.4vw, 44px); }
+.give-card h3 { color: #fff; font-family: var(--font-display); font-size: clamp(1.6rem, 2.6vw, 2.1rem); letter-spacing: -0.02em; }
+.give-facts { list-style: none; margin: 28px 0; padding: 22px 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; border-top: 1px solid var(--line-dark); border-bottom: 1px solid var(--line-dark); }
+.give-facts b { display: block; color: var(--teal); font-size: 1.8rem; line-height: 1.1; }
+.give-facts span { display: block; margin-top: 8px; color: var(--on-dark-muted); font-size: .78rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; line-height: 1.5; }
+.give-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+@media (max-width: 900px) { .give-grid { grid-template-columns: minmax(0, 1fr); } .give-actions .btn { white-space: normal; } }
